@@ -133,7 +133,7 @@ import pandas as pd
 import torch
 from torch.utils.data import Dataset, random_split, ConcatDataset
 # Load the dataset
-file_path = '/home/arjay55/code/datasets/iris_dataset.csv' # Replace with your file path
+file_path = '/home/uname/code/datasets/iris_dataset.csv' # Replace with your file path
 iris_data = pd.read_csv(file_path)
 
 # Convert class labels to integer-encoded
